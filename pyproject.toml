@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "email-organizer-worker"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+  "mistralai-workflows>=0.4,<1",
+  "pydantic>=2",
+  "httpx>=0.27",
+]
+
+[tool.setuptools.packages.find]
+where = ["apps/worker/src"]
